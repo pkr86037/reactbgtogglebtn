@@ -1,0 +1,38 @@
+@import "tailwindcss";
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+.button{
+  padding: 10px 40px;
+  background-color: #fff;
+  color: black;
+  font-size: 20px;
+  font-weight: 900;
+  border-radius: 20px;
+  margin-top:20px; 
+  border: 2px solid grey;
+  cursor: pointer;
+  box-shadow: 1px 1px 10px blue;
+}
+
+.button:hover{
+  background-color: grey;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+h1{
+  font-size: 50px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+p{
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
