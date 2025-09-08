@@ -9,7 +9,6 @@ export const ThemeProvider = ({ children }) => {
     setTheme((prevTheme) => (prevTheme === "dark" ? "light" : "dark"));
   };
 
-  // 🔥 Update body background whenever theme changes
   useEffect(() => {
     document.body.style.backgroundColor = theme === "dark" ? "black" : "white";
     document.body.style.color = theme === "dark" ? "white" : "black";
